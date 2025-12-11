@@ -50,7 +50,7 @@ export const LoginView = () => {
                 const userRole = tokenManager.getUserRole();
 
                 if (userRole === "AGENTF_OFFLINE") {
-                    router.push("/pro");
+                    // router.push("/pro");
                 } else if (userRole === "AGENTF_ONLINE") {
                     router.push("/basic/analysis");
                 } else {
